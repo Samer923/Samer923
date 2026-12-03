@@ -3,6 +3,8 @@
 Pas afgestudeerd als **professionele bachelor Elektronica-ICT** (UCLL), na een graduaat Internet of Things en een opleiding elektrische installatietechniek.
 Ik werk het liefst waar **software en hardware samenkomen**: van code en databanken tot installaties en apparaten.
 
+> Op zoek naar een eerste job in **software, automatisering, IoT of AI** in Vlaanderen en Brussel.
+
 ## Waar ik mee werk
 
 | Domein | Technologie |
