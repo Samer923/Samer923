@@ -1,16 +1,26 @@
-## Hi there 👋
+# Samer Haj Rashid
 
-<!--
-**Samer923/Samer923** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pas afgestudeerd als **professionele bachelor Elektronica-ICT** (UCLL), na een graduaat Internet of Things en een opleiding elektrische installatietechniek.
+Ik werk het liefst waar **software en hardware samenkomen**: van code en databanken tot installaties en apparaten.
 
-Here are some ideas to get you started:
+## Waar ik mee werk
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Domein | Technologie |
+|---|---|
+| Software | Python (Django), C# en .NET (WPF, MAUI), C op Linux, PHP (Laravel), JavaScript, React |
+| Databanken | PostgreSQL, SQL |
+| IoT & automatisering | KNX (ETS), Modbus TCP, MQTT, ESP32 |
+| AI & automatisatie | n8n met AI-agents, Ollama |
+| Tools | Git, Docker, Linux, Agile Scrum |
+
+## Projecten
+
+- **Event- en RSVP-platform** (lopend project, in opbouw): webplatform om evenementen, gasten en RSVP's te beheren. Django REST Framework, PostgreSQL, React, Docker. De code is niet publiek.
+- **Fixture Editor**: DMX-lichtsturing in C# (.NET 8, WPF), teamproject aan UCLL.
+- **LED-sturing via ESP32**: server en client in C op Linux die via UART een LED op een ESP32 aansturen.
+- **StageDatabank**: Laravel-platform voor stagebeheer met rollen en rechten per gebruiker.
+- **Energiebeheersysteem** (stage Groep Alelek): opvolgen van energiedata van net en zonnepanelen, en laadpalen en batterijen aansturen via de smartphone.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/samer-haj-rashid)
